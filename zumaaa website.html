@@ -1,0 +1,134 @@
+
+<style>
+    body {
+        font-family: Arial;
+        margin: 0;
+        background: #f2f2f2;
+    }
+    header {
+        background: #003366;
+        color: white;
+        padding: 15px;
+        text-align: center;
+    }
+    nav {
+        background: #0055aa;
+        padding: 10px;
+        text-align: center;
+    }
+    nav a {
+        color: white;
+        text-decoration: none;
+        padding: 10px 15px;
+    }
+    nav a:hover {
+        background: #003366;
+        border-radius: 5px;
+    }
+    .container {
+        padding: 20px;
+        background: white;
+        margin: 20px;
+        border-radius: 10px;
+    }
+    input, select {
+        padding: 8px;
+        margin: 5px;
+        width: 250px;
+    }
+    button {
+        padding: 10px 15px;
+        background: #0077cc;
+        color: white;
+        border: none;
+        cursor: pointer;
+    }
+</style>
+<div>
+<header><h1>Zuma Sports - Homepage</h1></header>
+<nav>
+    <a href="#login">Login</a>
+    <a href="#register">Register</a>
+    <a href="#admin">Admin Dashboard</a>
+    <a href="#sports">Sports Management</a>
+    <a href="#events">Events</a>
+    <a href="#players">Players</a>
+    <a href="#booking">Booking</a>
+    <a href="#feedback">Feedback</a>
+</nav>
+<div class="container">
+    <h2>Welcome to Zuma Sports</h2>
+    <p>This is the main homepage of the system.</p>
+</div>
+</div>
+
+
+<div id="login" class="container">
+    <h2>Login</h2>
+    <input type="email" placeholder="Enter Email"><br>
+    <input type="password" placeholder="Enter Password"><br>
+    <button onclick="alert('Login Successful')">Login</button>
+</div>
+
+<div id="register" class="container">
+    <h2>Registration</h2>
+    <input type="text" placeholder="Full Name"><br>
+    <input type="email" placeholder="Email"><br>
+    <input type="password" placeholder="Password"><br>
+    <button onclick="alert('Registered Successfully')">Register</button>
+</div>
+
+
+<div id="admin" class="container">
+    <h2>Admin Dashboard</h2>
+    <p>Manage users, sports, events, bookings, and reports.</p>
+</div>
+
+
+<div id="sports" class="container">
+    <h2>Sports Management</h2>
+    <label>Sport Name:</label>
+    <input type="text"><br>
+    <button onclick="alert('Sport Added')">Add Sport</button>
+</div>
+
+<div id="events" class="container">
+    <h2>Event & Tournament Management</h2>
+    <label>Event Title:</label>
+    <input type="text"><br>
+    <button onclick="alert('Event Created')">Create Event</button>
+</div>
+
+
+
+<div id="players" class="container">
+    <h2>Player & Team Profiles</h2>
+    <label>Player Name:</label>
+    <input type="text"><br>
+    <button onclick="alert('Player Saved')">Save Player</button>
+</div>
+
+
+
+<div id="booking" class="container">
+    <h2>Booking & Payment Module</h2>
+    <label>Choose Sport:</label>
+    <select>
+        <option>Football</option>
+        <option>Cricket</option>
+        <option>Basketball</option>
+    </select>
+    <br>
+    <button onclick="alert('Booking Completed')">Book Now</button>
+</div>
+
+
+<div id="feedback" class="container">
+    <h2>Feedback & Analytics Dashboard</h2>
+    <textarea placeholder="Give your feedback" rows="4" cols="50"></textarea><br>
+    <button onclick="alert('Feedback Submitted')">Submit</button>
+</div>
+
+<script>
+    console.log("Zuma Sports Loaded Successfully");
+</script>
